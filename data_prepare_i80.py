@@ -8,6 +8,7 @@ data['Location'].unique()
 
 # 筛选道路
 road = 'i-80'
+road_1 = 'us-101'
 data = data[data['Location'] == road]
 plt.axis('equal')
 
@@ -59,3 +60,10 @@ mat_q = mat_v*mat
 # 保存
 np.savez('mat_q_i80.npz', data=mat_q[:150, 750:1050])
 # np.savez('mat_v_i80.npz', data=mat_v[:150, 750:1050])
+# np.savez('mat_q_us101.npz',data = mat_q[:-30,1:-5])  # 适当截取
+
+# 拟合参数
+# us101 MyLoss_10
+# vf = 86.5
+# ve = 33.0
+# kj = 0.1332
